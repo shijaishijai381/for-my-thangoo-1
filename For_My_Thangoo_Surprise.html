@@ -1,0 +1,1699 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For My Thangoo ❤️ | 20th Birthday &amp; Love Anniversary</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&amp;family=Noto+Sans+Tamil:wght@500;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Canvas Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Poppins"', '"Noto Sans Tamil"', 'sans-serif'],
+                        serif: ['"Playfair Display"', '"Noto Sans Tamil"', 'serif'],
+                        script: ['"Dancing Script"', '"Noto Sans Tamil"', 'cursive'],
+                        tamil: ['"Noto Sans Tamil"', '"Poppins"', 'sans-serif'],
+                    },
+                    colors: {
+                        velvet: '#0d040b',
+                        crimson: '#ff2a6d',
+                        roseSoft: '#ffb3c6',
+                        goldGlow: '#ffd166',
+                    },
+                    animation: {
+                        'float': 'floatAnim 4s ease-in-out infinite',
+                        'wiggle': 'wiggleAnim 2.8s ease-in-out infinite',
+                        'spin-disc': 'spin 7s linear infinite',
+                        'glow-badge': 'glowBadge 2s infinite',
+                    },
+                    keyframes: {
+                        floatAnim: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        wiggleAnim: {
+                            '0%, 100%': { transform: 'rotate(-5deg)' },
+                            '50%': { transform: 'rotate(5deg)' },
+                        },
+                        glowBadge: {
+                            '0%, 100%': {
+                                boxShadow: '0 0 22px rgba(255, 42, 109, 0.75), 0 0 44px rgba(255, 209, 102, 0.55)',
+                                transform: 'scale(1)'
+                            },
+                            '50%': {
+                                boxShadow: '0 0 38px rgba(255, 42, 109, 1), 0 0 72px rgba(255, 209, 102, 0.85)',
+                                transform: 'scale(1.04)'
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            background-color: #0d040b;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* STRICT FIXED CENTER LOCK SCREENS (NO SCROLLING ON LOCK SCREENS) */
+        .fixed-lock-screen {
+            position: fixed;
+            inset: 0;
+            width: 100vw;
+            height: 100dvh;
+            overflow: hidden;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 30;
+            padding: 3.5rem 1rem 1.5rem 1rem;
+        }
+        .fixed-lock-screen.active {
+            display: flex;
+        }
+
+        /* Scrollable Content Pages */
+        .scroll-step-page {
+            display: none;
+            min-height: 100vh;
+            animation: fadeInStep 0.45s ease forwards;
+        }
+        .scroll-step-page.active {
+            display: block;
+        }
+        @keyframes fadeInStep {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Glassmorphism Cards */
+        .glass-card {
+            background: rgba(26, 10, 22, 0.84);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 179, 198, 0.28);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+        }
+
+        /* Crisp High-Contrast Romantic Letter Box (Bright Pure White Text) */
+        .romantic-letter-card {
+            background: linear-gradient(160deg, rgba(44, 14, 36, 0.96) 0%, rgba(22, 7, 18, 0.98) 100%);
+            border: 2px solid rgba(255, 209, 102, 0.5);
+            box-shadow: 0 22px 55px rgba(0, 0, 0, 0.85), 0 0 25px rgba(255, 42, 109, 0.25);
+            color: #ffffff;
+        }
+
+        /* Shimmer Text */
+        .text-shimmer {
+            background: linear-gradient(90deg, #ff85a1, #ffd166, #ff2a6d, #ffd166);
+            background-size: 220% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmerAnim 3.5s linear infinite;
+        }
+        @keyframes shimmerAnim {
+            to { background-position: 220% center; }
+        }
+
+        /* Glowing 20th Birthday Heart Badge */
+        .twenty-glow-badge {
+            background: linear-gradient(135deg, rgba(255, 42, 109, 0.42), rgba(255, 209, 102, 0.35));
+            border: 2px solid #ffd166;
+            text-shadow: 0 0 14px rgba(255, 209, 102, 0.95), 0 0 28px rgba(255, 42, 109, 0.95);
+            animation: glowBadge 2s infinite;
+        }
+
+        /* Road Dash Animation */
+        .road-dash-anim {
+            stroke-dasharray: 12 10;
+            animation: roadDash 16s linear infinite;
+        }
+        @keyframes roadDash {
+            to { stroke-dashoffset: -440; }
+        }
+
+        /* Pink Heart Pattern for Step 5 Finale */
+        .pink-heart-finale {
+            background-color: #ffd6e4;
+            background-image:
+                url("data:image/svg+xml,%3Csvg width='52' height='52' viewBox='0 0 52 52' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M26 39l-2-1.8C16.5 30.3 11.5 25.8 11.5 20.3 11.5 15.8 15 12.2 19.5 12.2c2.5 0 4.9 1.2 6.5 3 1.6-1.8 4-3 6.5-3 4.5 0 8 3.6 8 8.1 0 5.5-5 10-12.5 16.9L26 39z' fill='%23ff2a6d' fill-opacity='0.22'/%3E%3C/svg%3E"),
+                linear-gradient(180deg, #ffe0eb 0%, #ffb8d0 100%);
+        }
+
+        /* Floating Hearts & Popping Emojis */
+        .floating-heart {
+            position: fixed;
+            bottom: -40px;
+            pointer-events: none;
+            z-index: 25;
+            animation: floatHeartUp linear forwards;
+        }
+        @keyframes floatHeartUp {
+            0% { transform: translateY(0) scale(0.85) rotate(0deg); opacity: 0; }
+            15% { opacity: 0.9; }
+            85% { opacity: 0.9; }
+            100% { transform: translateY(-110vh) scale(1.25) rotate(20deg); opacity: 0; }
+        }
+
+        .pop-emoji {
+            position: fixed;
+            pointer-events: none;
+            z-index: 45;
+            font-size: 2rem;
+            animation: popEmojiBurst 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        @keyframes popEmojiBurst {
+            0% { transform: scale(0) translateY(0); opacity: 0; }
+            35% { transform: scale(1.35) translateY(-20px); opacity: 1; }
+            100% { transform: scale(0.95) translateY(-90px); opacity: 0; }
+        }
+
+        @keyframes shakeCard {
+            0%, 100% { transform: translateX(0); }
+            25%, 75% { transform: translateX(-8px); }
+            50% { transform: translateX(8px); }
+        }
+        .shake { animation: shakeCard 0.35s ease-in-out; }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:"Poppins", "Noto Sans Tamil", sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.-bottom-7{bottom:-1.75rem}.-bottom-8{bottom:-2rem}.-left-2{left:-0.5rem}.-right-2{right:-0.5rem}.-top-11{top:-2.75rem}.-top-12{top:-3rem}.-top-3{top:-0.75rem}.bottom-3{bottom:0.75rem}.bottom-4{bottom:1rem}.bottom-\[-10\%\]{bottom:-10%}.left-0{left:0px}.left-1\/2{left:50%}.left-3{left:0.75rem}.left-4{left:1rem}.left-\[-10\%\]{left:-10%}.right-0{right:0px}.right-3{right:0.75rem}.right-4{right:1rem}.right-5{right:1.25rem}.right-\[-10\%\]{right:-10%}.top-0{top:0px}.top-14{top:3.5rem}.top-5{top:1.25rem}.top-\[-10\%\]{top:-10%}.-z-10{z-index:-10}.z-10{z-index:10}.z-20{z-index:20}.z-40{z-index:40}.z-50{z-index:50}.col-span-full{grid-column:1 / -1}.mx-1\.5{margin-left:0.375rem;margin-right:0.375rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-14{margin-bottom:3.5rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:0.5rem}.mb-20{margin-bottom:5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mb-7{margin-bottom:1.75rem}.mb-8{margin-bottom:2rem}.mr-1{margin-right:0.25rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.mt-3\.5{margin-top:0.875rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mt-7{margin-top:1.75rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-\[4\/5\]{aspect-ratio:4/5}.h-0\.5{height:0.125rem}.h-10{height:2.5rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-2\.5{height:0.625rem}.h-20{height:5rem}.h-24{height:6rem}.h-32{height:8rem}.h-9{height:2.25rem}.h-96{height:24rem}.h-auto{height:auto}.h-full{height:100%}.max-h-\[85vh\]{max-height:85vh}.min-h-\[82vh\]{min-height:82vh}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-12{width:3rem}.w-14{width:3.5rem}.w-2\.5{width:0.625rem}.w-20{width:5rem}.w-24{width:6rem}.w-3{width:0.75rem}.w-32{width:8rem}.w-9{width:2.25rem}.w-96{width:24rem}.w-full{width:100%}.min-w-0{min-width:0px}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-5xl{max-width:64rem}.max-w-\[95vw\]{max-width:95vw}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes floatAnim{0%, 100%{transform:translateY(0px)}50%{transform:translateY(-10px)}}.animate-float{animation:floatAnim 4s ease-in-out infinite}@keyframes spin{to{transform:rotate(360deg)}}.animate-spin-disc{animation:spin 7s linear infinite}@keyframes wiggleAnim{0%, 100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}.animate-wiggle{animation:wiggleAnim 2.8s ease-in-out infinite}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.space-x-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.375rem * var(--tw-space-x-reverse));margin-left:calc(0.375rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.75rem * var(--tw-space-x-reverse));margin-left:calc(0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-12 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(3rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(3rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-pre-line{white-space:pre-line}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-crimson\/40{border-color:rgb(255 42 109 / 0.4)}.border-crimson\/45{border-color:rgb(255 42 109 / 0.45)}.border-crimson\/50{border-color:rgb(255 42 109 / 0.5)}.border-crimson\/55{border-color:rgb(255 42 109 / 0.55)}.border-goldGlow{--tw-border-opacity:1;border-color:rgb(255 209 102 / var(--tw-border-opacity, 1))}.border-goldGlow\/25{border-color:rgb(255 209 102 / 0.25)}.border-goldGlow\/30{border-color:rgb(255 209 102 / 0.3)}.border-goldGlow\/35{border-color:rgb(255 209 102 / 0.35)}.border-goldGlow\/40{border-color:rgb(255 209 102 / 0.4)}.border-goldGlow\/45{border-color:rgb(255 209 102 / 0.45)}.border-goldGlow\/50{border-color:rgb(255 209 102 / 0.5)}.border-pink-400\/30{border-color:rgb(244 114 182 / 0.3)}.border-rose-300{--tw-border-opacity:1;border-color:rgb(253 164 175 / var(--tw-border-opacity, 1))}.border-rose-400{--tw-border-opacity:1;border-color:rgb(251 113 133 / var(--tw-border-opacity, 1))}.border-roseSoft\/25{border-color:rgb(255 179 198 / 0.25)}.border-roseSoft\/30{border-color:rgb(255 179 198 / 0.3)}.border-roseSoft\/45{border-color:rgb(255 179 198 / 0.45)}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/15{border-color:rgb(255 255 255 / 0.15)}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.border-white\/25{border-color:rgb(255 255 255 / 0.25)}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-500\/20{background-color:rgb(245 158 11 / 0.2)}.bg-black\/50{background-color:rgb(0 0 0 / 0.5)}.bg-black\/55{background-color:rgb(0 0 0 / 0.55)}.bg-black\/70{background-color:rgb(0 0 0 / 0.7)}.bg-black\/75{background-color:rgb(0 0 0 / 0.75)}.bg-black\/80{background-color:rgb(0 0 0 / 0.8)}.bg-black\/85{background-color:rgb(0 0 0 / 0.85)}.bg-black\/90{background-color:rgb(0 0 0 / 0.9)}.bg-crimson{--tw-bg-opacity:1;background-color:rgb(255 42 109 / var(--tw-bg-opacity, 1))}.bg-crimson\/25{background-color:rgb(255 42 109 / 0.25)}.bg-goldGlow{--tw-bg-opacity:1;background-color:rgb(255 209 102 / var(--tw-bg-opacity, 1))}.bg-goldGlow\/20{background-color:rgb(255 209 102 / 0.2)}.bg-pink-500{--tw-bg-opacity:1;background-color:rgb(236 72 153 / var(--tw-bg-opacity, 1))}.bg-rose-100{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-white\/15{background-color:rgb(255 255 255 / 0.15)}.bg-white\/20{background-color:rgb(255 255 255 / 0.2)}.bg-white\/25{background-color:rgb(255 255 255 / 0.25)}.bg-white\/5{background-color:rgb(255 255 255 / 0.05)}.bg-black\/25{background-color:rgb(0 0 0 / 0.25)}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.bg-gradient-to-tr{background-image:linear-gradient(to top right, var(--tw-gradient-stops))}.from-\[\#1b0816\]{--tw-gradient-from:#1b0816 var(--tw-gradient-from-position);--tw-gradient-to:rgb(27 8 22 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#1c0818\]{--tw-gradient-from:#1c0818 var(--tw-gradient-from-position);--tw-gradient-to:rgb(28 8 24 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-500{--tw-gradient-from:#f59e0b var(--tw-gradient-from-position);--tw-gradient-to:rgb(245 158 11 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-crimson{--tw-gradient-from:#ff2a6d var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 42 109 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-emerald-400{--tw-gradient-from:#34d399 var(--tw-gradient-from-position);--tw-gradient-to:rgb(52 211 153 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-pink-500{--tw-gradient-from:#ec4899 var(--tw-gradient-from-position);--tw-gradient-to:rgb(236 72 153 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-rose-500{--tw-gradient-from:#f43f5e var(--tw-gradient-from-position);--tw-gradient-to:rgb(244 63 94 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-rose-600{--tw-gradient-from:#e11d48 var(--tw-gradient-from-position);--tw-gradient-to:rgb(225 29 72 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-\[\#260b20\]{--tw-gradient-to:rgb(38 11 32 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #260b20 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-\[\#2b0d23\]{--tw-gradient-to:rgb(43 13 35 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #2b0d23 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-crimson{--tw-gradient-to:rgb(255 42 109 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #ff2a6d var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-rose-500{--tw-gradient-to:rgb(244 63 94 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #f43f5e var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-\[\#130510\]{--tw-gradient-to:#130510 var(--tw-gradient-to-position)}.to-\[\#140510\]{--tw-gradient-to:#140510 var(--tw-gradient-to-position)}.to-amber-400{--tw-gradient-to:#fbbf24 var(--tw-gradient-to-position)}.to-amber-500{--tw-gradient-to:#f59e0b var(--tw-gradient-to-position)}.to-crimson{--tw-gradient-to:#ff2a6d var(--tw-gradient-to-position)}.to-pink-400{--tw-gradient-to:#f472b6 var(--tw-gradient-to-position)}.to-pink-500{--tw-gradient-to:#ec4899 var(--tw-gradient-to-position)}.to-pink-600{--tw-gradient-to:#db2777 var(--tw-gradient-to-position)}.to-purple-600{--tw-gradient-to:#9333ea var(--tw-gradient-to-position)}.to-rose-700{--tw-gradient-to:#be123c var(--tw-gradient-to-position)}.to-teal-500{--tw-gradient-to:#14b8a6 var(--tw-gradient-to-position)}.object-cover{object-fit:cover}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-7{padding:1.75rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-7{padding-left:1.75rem;padding-right:1.75rem}.px-8{padding-left:2rem;padding-right:2rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-16{padding-bottom:4rem}.pb-24{padding-bottom:6rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pb-5{padding-bottom:1.25rem}.pt-1{padding-top:0.25rem}.pt-20{padding-top:5rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.font-sans{font-family:"Poppins", "Noto Sans Tamil", sans-serif}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.font-script{font-family:"Dancing Script", "Noto Sans Tamil", cursive}.font-serif{font-family:"Playfair Display", "Noto Sans Tamil", serif}.font-tamil{font-family:"Noto Sans Tamil", "Poppins", sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-\[0\.22em\]{letter-spacing:0.22em}.tracking-\[0\.35em\]{letter-spacing:0.35em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-black{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.text-crimson{--tw-text-opacity:1;color:rgb(255 42 109 / var(--tw-text-opacity, 1))}.text-goldGlow{--tw-text-opacity:1;color:rgb(255 209 102 / var(--tw-text-opacity, 1))}.text-pink-400{--tw-text-opacity:1;color:rgb(244 114 182 / var(--tw-text-opacity, 1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-rose-900{--tw-text-opacity:1;color:rgb(136 19 55 / var(--tw-text-opacity, 1))}.text-rose-950{--tw-text-opacity:1;color:rgb(76 5 25 / var(--tw-text-opacity, 1))}.text-roseSoft{--tw-text-opacity:1;color:rgb(255 179 198 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-white\/50{color:rgb(255 255 255 / 0.5)}.text-white\/85{color:rgb(255 255 255 / 0.85)}.text-white\/90{color:rgb(255 255 255 / 0.9)}.text-white\/95{color:rgb(255 255 255 / 0.95)}.text-white\/80{color:rgb(255 255 255 / 0.8)}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.placeholder-white\/30::placeholder{color:rgb(255 255 255 / 0.3)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-crimson\/40{--tw-shadow-color:rgb(255 42 109 / 0.4);--tw-shadow:var(--tw-shadow-colored)}.blur-\[120px\]{--tw-blur:blur(120px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.drop-shadow-lg{--tw-drop-shadow:drop-shadow(0 10px 8px rgb(0 0 0 / 0.04)) drop-shadow(0 4px 3px rgb(0 0 0 / 0.1));filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.drop-shadow-xl{--tw-drop-shadow:drop-shadow(0 20px 13px rgb(0 0 0 / 0.03)) drop-shadow(0 8px 5px rgb(0 0 0 / 0.08));filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-lg{--tw-backdrop-blur:blur(16px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.selection\:bg-crimson *::selection{--tw-bg-opacity:1;background-color:rgb(255 42 109 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-crimson::selection{--tw-bg-opacity:1;background-color:rgb(255 42 109 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:bg-black\/85:hover{background-color:rgb(0 0 0 / 0.85)}.hover\:bg-crimson\/30:hover{background-color:rgb(255 42 109 / 0.3)}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:bg-white\/25:hover{background-color:rgb(255 255 255 / 0.25)}.hover\:text-goldGlow:hover{--tw-text-opacity:1;color:rgb(255 209 102 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.focus\:border-goldGlow:focus{--tw-border-opacity:1;border-color:rgb(255 209 102 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:-left-10{left:-2.5rem}.sm\:-left-9{left:-2.25rem}.sm\:-right-10{right:-2.5rem}.sm\:-right-9{right:-2.25rem}.sm\:h-24{height:6rem}.sm\:h-32{height:8rem}.sm\:h-44{height:11rem}.sm\:w-24{width:6rem}.sm\:w-32{width:8rem}.sm\:w-44{width:11rem}.sm\:w-5{width:1.25rem}.sm\:w-auto{width:auto}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:gap-8{gap:2rem}.sm\:space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.sm\:p-10{padding:2.5rem}.sm\:p-11{padding:2.75rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:p-9{padding:2.25rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-6xl{font-size:3.75rem;line-height:1}.sm\:text-7xl{font-size:4.5rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}</style></head>
+<body class="font-sans antialiased selection:bg-crimson selection:text-white" style="overflow: hidden;">
+
+    <!-- Ambient Radial Glows -->
+    <div class="fixed inset-0 pointer-events-none -z-10 overflow-hidden">
+        <div class="absolute top-[-10%] left-[-10%] w-96 h-96 bg-crimson/25 rounded-full blur-[120px]"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-96 h-96 bg-amber-500/20 rounded-full blur-[120px]"></div>
+    </div>
+
+    <!-- Top Fixed Progress Header -->
+    <header class="fixed top-0 left-0 right-0 z-40 bg-black/75 backdrop-blur-md border-b border-white/10 px-4 py-2.5">
+        <div class="max-w-4xl mx-auto flex items-center justify-between text-xs">
+            <span class="font-script text-lg sm:text-xl text-roseSoft font-bold">For My Thangoo ❤️</span>
+            <div class="flex items-center space-x-1.5 sm:space-x-2">
+                <span id="dot-1" class="w-2.5 h-2.5 rounded-full bg-crimson transition-all"></span>
+                <span class="w-3 sm:w-5 h-0.5 bg-white/20"></span>
+                <span id="dot-2" class="w-2.5 h-2.5 rounded-full bg-white/25 transition-all"></span>
+                <span class="w-3 sm:w-5 h-0.5 bg-white/20"></span>
+                <span id="dot-3" class="w-2.5 h-2.5 rounded-full bg-white/25 transition-all"></span>
+                <span class="w-3 sm:w-5 h-0.5 bg-white/20"></span>
+                <span id="dot-4" class="w-2.5 h-2.5 rounded-full bg-white/25 transition-all"></span>
+                <span class="w-3 sm:w-5 h-0.5 bg-white/20"></span>
+                <span id="dot-5" class="w-2.5 h-2.5 rounded-full bg-white/25 transition-all"></span>
+            </div>
+            <span id="step-label" class="text-goldGlow font-bold">Step 1 / 5</span>
+        </div>
+    </header>
+
+    <!-- Separate Audio Players for Birthday & Anniversary -->
+    <audio id="bday-audio" loop=""></audio>
+    <audio id="anniv-audio" loop=""></audio>
+
+    <!-- ===================================================================== -->
+    <!-- STEP 1: FIXED CENTER BIRTHDAY LOCK SCREEN ("Happy Birthday Thangoo")  -->
+    <!-- ===================================================================== -->
+    <section id="step-1" class="fixed-lock-screen active">
+        <div class="max-w-md w-full relative">
+            <!-- Top-Left Cute Panda Sticker -->
+            <div class="absolute -top-12 -left-2 sm:-left-10 w-20 h-20 sm:w-24 sm:h-24 animate-float z-20 select-none pointer-events-none">
+                <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-xl">
+                    <circle cx="30" cy="30" r="16" fill="#1b1722"></circle>
+                    <circle cx="90" cy="30" r="16" fill="#1b1722"></circle>
+                    <circle cx="60" cy="64" r="42" fill="#ffffff"></circle>
+                    <ellipse cx="43" cy="58" rx="11" ry="14" transform="rotate(-15 43 58)" fill="#1b1722"></ellipse>
+                    <ellipse cx="77" cy="58" rx="11" ry="14" transform="rotate(15 77 58)" fill="#1b1722"></ellipse>
+                    <circle cx="45" cy="56" r="4" fill="#ffffff"></circle>
+                    <circle cx="75" cy="56" r="4" fill="#ffffff"></circle>
+                    <ellipse cx="60" cy="71" rx="6" ry="4" fill="#1b1722"></ellipse>
+                    <path d="M52 79 Q60 86 68 79" stroke="#1b1722" stroke-width="3" fill="none" stroke-linecap="round"></path>
+                    <circle cx="34" cy="72" r="6" fill="#ff758f" opacity="0.75"></circle>
+                    <circle cx="86" cy="72" r="6" fill="#ff758f" opacity="0.75"></circle>
+                    <polygon points="60,4 45,26 75,26" fill="#ff2a6d"></polygon>
+                    <circle cx="60" cy="4" r="4" fill="#ffd166"></circle>
+                </svg>
+            </div>
+
+            <!-- Top-Right Cute Teddy Bear Sticker -->
+            <div class="absolute -top-12 -right-2 sm:-right-10 w-20 h-20 sm:w-24 sm:h-24 animate-wiggle z-20 select-none pointer-events-none">
+                <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-xl">
+                    <circle cx="30" cy="32" r="16" fill="#c68642"></circle>
+                    <circle cx="30" cy="32" r="9" fill="#f1c27d"></circle>
+                    <circle cx="90" cy="32" r="16" fill="#c68642"></circle>
+                    <circle cx="90" cy="32" r="9" fill="#f1c27d"></circle>
+                    <circle cx="60" cy="65" r="40" fill="#c68642"></circle>
+                    <ellipse cx="60" cy="75" rx="18" ry="14" fill="#f1c27d"></ellipse>
+                    <circle cx="46" cy="56" r="4.5" fill="#2b121d"></circle>
+                    <circle cx="74" cy="56" r="4.5" fill="#2b121d"></circle>
+                    <ellipse cx="60" cy="70" rx="6" ry="4" fill="#2b121d"></ellipse>
+                    <path d="M53 78 Q60 84 67 78" stroke="#2b121d" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+                    <circle cx="35" cy="68" r="6" fill="#ff758f" opacity="0.7"></circle>
+                    <circle cx="85" cy="68" r="6" fill="#ff758f" opacity="0.7"></circle>
+                </svg>
+            </div>
+
+            <!-- Bottom Corner Kiss & Teddy Stickers -->
+            <div class="absolute -bottom-7 left-3 text-3xl sm:text-4xl animate-wiggle z-20 select-none pointer-events-none">💋</div>
+            <div class="absolute -bottom-7 right-3 text-3xl sm:text-4xl animate-float z-20 select-none pointer-events-none">🧸💖</div>
+
+            <!-- Center Password Card -->
+            <div id="bday-lock-box" class="glass-card rounded-3xl p-6 sm:p-9 text-center border-2 border-goldGlow/45 relative z-10">
+                <div class="inline-flex items-center space-x-1.5 px-3 py-1 rounded-full bg-crimson/25 border border-crimson/50 text-[11px] font-bold text-roseSoft mb-3">
+                    <span>🐼</span>
+                    <span>20th Birthday Surprise</span>
+                    <span>🧸</span>
+                </div>
+
+                <h1 class="font-script text-4xl sm:text-5xl font-bold text-shimmer mb-2 leading-tight">
+                    Happy Birthday Thangoo
+                </h1>
+                <p class="text-xs sm:text-sm text-white/95 mb-5">
+                    Unlock your special 20th birthday surprise inside 💋✨
+                </p>
+
+                <div class="space-y-3.5">
+                    <label for="bday-code-input" class="block text-xs uppercase tracking-widest text-goldGlow font-bold">
+                        Enter your secret code
+                    </label>
+                    <input type="password" id="bday-code-input" inputmode="numeric" maxlength="12" placeholder="•••••••" class="w-full text-center tracking-[0.35em] text-xl font-bold py-3 px-4 rounded-2xl bg-black/70 border border-roseSoft/45 focus:border-goldGlow focus:outline-none text-white placeholder-white/30 transition-all">
+                    <p id="bday-code-err" class="hidden text-xs text-rose-400 font-semibold">
+                        Wrong secret code Thangoo! Try again 💖
+                    </p>
+                    <button onclick="checkBirthdayCode()" class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-crimson via-rose-500 to-amber-500 text-white font-bold text-sm sm:text-base shadow-lg shadow-crimson/40 active:scale-95 transition-all flex items-center justify-center space-x-2">
+                        <i class="fa-solid fa-unlock-keyhole"></i>
+                        <span>Enter Inside</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- STEP 2: BIRTHDAY CELEBRATION ("Happy Birthday My Chellam")            -->
+    <!-- ===================================================================== -->
+    <section id="step-2" class="scroll-step-page pt-20 pb-24 px-4 sm:px-6 max-w-5xl mx-auto">
+        <!-- Hero Banner -->
+        <div class="text-center space-y-4 mb-10">
+            <div class="inline-flex items-center space-x-2 px-4 py-1 rounded-full bg-white/10 border border-roseSoft/30 text-xs text-roseSoft">
+                <span>🎈</span>
+                <span>Happy Birthday Celebration</span>
+                <span>🐼</span>
+            </div>
+
+            <h1 class="font-script text-5xl sm:text-7xl font-bold text-shimmer py-1">
+                Happy Birthday My Chellam
+            </h1>
+
+            <!-- Glowing "20th Birthday ❤️" Badge -->
+            <div class="pt-1 flex justify-center">
+                <div class="twenty-glow-badge inline-flex items-center space-x-3 px-7 py-3 rounded-full">
+                    <span class="text-xl sm:text-2xl">✨</span>
+                    <span class="font-serif text-2xl sm:text-4xl font-bold text-white tracking-wide">
+                        20th Birthday ❤️
+                    </span>
+                    <span class="text-xl sm:text-2xl">💖</span>
+                </div>
+            </div>
+
+            <div>
+                <button onclick="burstPopEmojis(['❤️', '💖', '🎂', '🥳', '🐼', '💋'])" class="px-5 py-2 rounded-full bg-white/10 hover:bg-crimson/30 border border-roseSoft/30 text-xs sm:text-sm text-white font-medium transition-all">
+                    Tap for Birthday Hearts &amp; Love Shower 🥰🎉
+                </button>
+            </div>
+        </div>
+
+        <!-- Custom Birthday Music Player -->
+        <div class="max-w-xl mx-auto mb-12">
+            <div class="glass-card rounded-3xl p-4 sm:p-5 border border-goldGlow/45 flex flex-col sm:flex-row items-center justify-between gap-3.5">
+                <div class="flex items-center space-x-3 w-full sm:w-auto">
+                    <button onclick="toggleBdaySong()" class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-crimson to-amber-400 text-white flex items-center justify-center shadow-lg shrink-0">
+                        <i id="bday-disc-icon" class="fa-solid fa-compact-disc text-2xl animate-spin-disc"></i>
+                    </button>
+                    <div class="min-w-0 flex-1">
+                        <span class="text-[10px] uppercase tracking-wider text-goldGlow font-bold block">Birthday Song Player</span>
+                        <h3 id="bday-song-title" class="text-sm font-bold text-white truncate">Chellam 20th Birthday Song 🎵</h3>
+                        <p id="bday-song-status" class="text-xs text-roseSoft">Ready to play birthday melody</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2 w-full sm:w-auto justify-end">
+                    <button onclick="toggleBdaySong()" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold text-white">
+                        Play / Pause
+                    </button>
+                    <button onclick="toggleMute('bday')" id="bday-mute-btn" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold text-white" title="Mute / Unmute">
+                        <i class="fa-solid fa-volume-high"></i>
+                    </button>
+                    
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 Birthday Photo Slots -->
+        <div class="mb-14">
+            <div class="text-center mb-7">
+                <span class="text-xs uppercase tracking-widest text-goldGlow font-bold">🎈 Sweet 20 Memories 🎈</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">
+                    Three Special Birthday Moments
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Photo 1 -->
+                <div class="glass-card rounded-3xl p-4 pb-5 relative border border-roseSoft/30">
+                    <div class="absolute -top-3 left-4 z-10 px-3 py-1 rounded-full bg-gradient-to-r from-crimson to-pink-500 text-[11px] font-bold text-white shadow-md">
+                        🎂 Happy Birthday!
+                    </div>
+                    <div class="relative w-full aspect-[4/5] rounded-2xl overflow-hidden bg-black/50 border border-white/15">
+                        <img id="bday-img-0" src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22750%22%20viewBox%3D%220%200%20600%20750%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23590d34%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23180512%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Crect%20width%3D%22600%22%20height%3D%22750%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22310%22%20r%3D%22110%22%20fill%3D%22rgba(255%2C255%2C255%2C0.12)%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22300%22%20y%3D%22345%22%20font-size%3D%22100%22%20text-anchor%3D%22middle%22%3E%F0%9F%8E%82%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22300%22%20y%3D%22485%22%20font-family%3D%22Georgia%2C%20serif%22%20font-size%3D%2228%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EHappy%2020th%20Birthday!%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22300%22%20y%3D%22525%22%20font-family%3D%22sans-serif%22%20font-size%3D%2216%22%20fill%3D%22%23ffd166%22%20text-anchor%3D%22middle%22%3EUnlock%20Creator%20Mode%20(%F0%9F%94%92)%20to%20add%20photo%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3C%2Fsvg%3E" alt="Birthday Photo 1" class="w-full h-full object-cover">
+                        
+                    </div>
+                    <div class="mt-3.5 text-center">
+                        <p id="bday-cap-0" class="font-script text-2xl text-white">Happy 20th Birthday Thangoo! 💖</p>
+                        
+                    </div>
+                </div>
+
+                <!-- Photo 2 -->
+                <div class="glass-card rounded-3xl p-4 pb-5 relative border border-roseSoft/30">
+                    <div class="absolute -top-3 left-4 z-10 px-3 py-1 rounded-full bg-gradient-to-r from-amber-500 to-crimson text-[11px] font-bold text-white shadow-md">
+                        ✨ Shine Bright!
+                    </div>
+                    <div class="relative w-full aspect-[4/5] rounded-2xl overflow-hidden bg-black/50 border border-white/15">
+                        <img id="bday-img-1" src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22750%22%20viewBox%3D%220%200%20600%20750%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23420d3d%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2315051a%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Crect%20width%3D%22600%22%20height%3D%22750%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22310%22%20r%3D%22110%22%20fill%3D%22rgba(255%2C255%2C255%2C0.12)%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22300%22%20y%3D%22345%22%20font-size%3D%22100%22%20text-anchor%3D%22middle%22%3E%F0%9F%90%BC%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22300%22%20y%3D%22485%22%20font-family%3D%22Georgia%2C%20serif%22%20font-size%3D%2228%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EMy%20Chellam%20%F0%9F%92%96%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22300%22%20y%3D%22525%22%20font-family%3D%22sans-serif%22%20font-size%3D%2216%22%20fill%3D%22%23ffd166%22%20text-anchor%3D%22middle%22%3EUnlock%20Creator%20Mode%20(%F0%9F%94%92)%20to%20add%20photo%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3C%2Fsvg%3E" alt="Birthday Photo 2" class="w-full h-full object-cover">
+                        
+                    </div>
+                    <div class="mt-3.5 text-center">
+                        <p id="bday-cap-1" class="font-script text-2xl text-white">My Favorite Smile Forever 🥰✨</p>
+                        
+                    </div>
+                </div>
+
+                <!-- Photo 3 -->
+                <div class="glass-card rounded-3xl p-4 pb-5 relative border border-roseSoft/30">
+                    <div class="absolute -top-3 left-4 z-10 px-3 py-1 rounded-full bg-gradient-to-r from-pink-500 to-purple-600 text-[11px] font-bold text-white shadow-md">
+                        🐼 Always Chellam!
+                    </div>
+                    <div class="relative w-full aspect-[4/5] rounded-2xl overflow-hidden bg-black/50 border border-white/15">
+                        <img id="bday-img-2" src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22750%22%20viewBox%3D%220%200%20600%20750%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23631130%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%231a0613%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Crect%20width%3D%22600%22%20height%3D%22750%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22310%22%20r%3D%22110%22%20fill%3D%22rgba(255%2C255%2C255%2C0.12)%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22300%22%20y%3D%22345%22%20font-size%3D%22100%22%20text-anchor%3D%22middle%22%3E%F0%9F%A7%B8%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22300%22%20y%3D%22485%22%20font-family%3D%22Georgia%2C%20serif%22%20font-size%3D%2228%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3ESweet%20Memories%20%E2%9C%A8%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22300%22%20y%3D%22525%22%20font-family%3D%22sans-serif%22%20font-size%3D%2216%22%20fill%3D%22%23ffd166%22%20text-anchor%3D%22middle%22%3EUnlock%20Creator%20Mode%20(%F0%9F%94%92)%20to%20add%20photo%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3C%2Fsvg%3E" alt="Birthday Photo 3" class="w-full h-full object-cover">
+                        
+                    </div>
+                    <div class="mt-3.5 text-center">
+                        <p id="bday-cap-2" class="font-script text-2xl text-white">20 Years of Pure Magic 🎂💕</p>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Crisp Bright White Birthday Letter (No duplicate bottom text) -->
+        <div class="max-w-3xl mx-auto mb-14">
+            <div class="romantic-letter-card rounded-3xl p-7 sm:p-11 relative">
+                <div class="flex items-center justify-between border-b border-white/20 pb-4 mb-5">
+                    <div>
+                        <span class="text-xs uppercase tracking-widest text-goldGlow font-bold block">20TH BIRTHDAY LETTER</span>
+                        <h3 id="display-bday-salutation" class="font-script text-3xl sm:text-4xl font-bold text-white mt-1">To My Dearest Chellam,</h3>
+                    </div>
+                    <span class="text-3xl">💌</span>
+                </div>
+
+                <!-- CRISP BRIGHT WHITE LETTER BODY -->
+                <div id="display-bday-letter" class="font-serif text-base sm:text-xl leading-relaxed text-white whitespace-pre-line">Happy 20th Birthday Thangoo! 🎂❤️
+
+Today you step into a brand new chapter of your life, and I am so grateful to celebrate it with you. Thank you for being my happiness, my peace, and my favorite person in this entire world. May this 20th year bring you endless smiles and everything your heart wishes for!</div>
+
+                <div class="mt-8 pt-4 border-t border-white/20 flex items-center justify-between">
+                    <div>
+                        <p class="text-xs uppercase tracking-wider text-roseSoft font-semibold">With all my love,</p>
+                        <p id="display-bday-signoff" class="font-script text-2xl sm:text-3xl font-bold text-goldGlow">Forever Yours</p>
+                    </div>
+                    <span class="text-2xl">🐼🎂💖</span>
+                </div>
+
+                <!-- Creator-Only Letter Editor -->
+                
+            </div>
+        </div>
+
+        <!-- Next: Love Anniversary Button -->
+        <div class="text-center">
+            <button onclick="goToStep(3)" class="px-8 py-4 rounded-full bg-gradient-to-r from-crimson to-pink-600 text-white font-bold text-base sm:text-lg shadow-2xl shadow-crimson/40 active:scale-95 transition-all inline-flex items-center space-x-3">
+                <span>Next: Love Anniversary ❤️</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- STEP 3: FIXED CENTER LOVE ANNIVERSARY LOCK SCREEN ("2024to2026")      -->
+    <!-- ===================================================================== -->
+    <section id="step-3" class="fixed-lock-screen">
+        <div class="max-w-md w-full relative">
+            <!-- Romantic Couple Hug, Kiss & Teddy Stickers -->
+            <div class="absolute -top-11 -left-2 sm:-left-9 text-4xl sm:text-5xl animate-wiggle z-20 select-none pointer-events-none">💋</div>
+            <div class="absolute -top-11 -right-2 sm:-right-9 text-4xl sm:text-5xl animate-float z-20 select-none pointer-events-none">💑</div>
+            <div class="absolute -bottom-8 left-3 text-3xl sm:text-4xl animate-float z-20 select-none pointer-events-none">🧸💕</div>
+            <div class="absolute -bottom-8 right-3 text-3xl sm:text-4xl animate-wiggle z-20 select-none pointer-events-none">😘💖</div>
+
+            <div id="anniv-lock-box" class="glass-card rounded-3xl p-6 sm:p-9 text-center border-2 border-crimson/55 relative z-10">
+                <div class="w-14 h-14 mx-auto mb-3 rounded-2xl bg-gradient-to-br from-crimson to-rose-700 flex items-center justify-center text-2xl shadow-lg">
+                    💋
+                </div>
+
+                <span class="text-[11px] uppercase tracking-[0.22em] text-roseSoft font-bold">Chapter Two</span>
+                <h1 class="font-script text-4xl sm:text-5xl font-bold text-shimmer mt-1 mb-2">
+                    Love Anniversary Surprise
+                </h1>
+                <p class="text-xs sm:text-sm text-white/95 mb-5">
+                    From 2024 to 2026 — Enter our anniversary secret code 💕
+                </p>
+
+                <div class="space-y-3.5">
+                    <label for="anniv-code-input" class="block text-xs uppercase tracking-widest text-goldGlow font-bold">
+                        Enter our anniversary secret code
+                    </label>
+                    <input type="password" id="anniv-code-input" placeholder="••••••••••" class="w-full text-center tracking-widest text-lg font-bold py-3 px-4 rounded-2xl bg-black/70 border border-crimson/55 focus:border-goldGlow focus:outline-none text-white placeholder-white/30 transition-all">
+                    <p id="anniv-code-err" class="hidden text-xs text-rose-400 font-semibold">
+                        Wrong secret code Chellam! Try again 💋
+                    </p>
+                    <button onclick="checkAnnivCode()" class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-rose-600 via-crimson to-pink-500 text-white font-bold text-sm sm:text-base shadow-lg shadow-crimson/40 active:scale-95 transition-all flex items-center justify-center space-x-2">
+                        <i class="fa-solid fa-heart"></i>
+                        <span>Unlock Love Anniversary</span>
+                    </button>
+                </div>
+
+                <button onclick="goToStep(2)" class="mt-4 text-xs text-roseSoft hover:text-white underline">
+                    ← Back to Birthday Page
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- STEP 4: ANNIVERSARY SONG, LETTER, BIKE RIDE MAP & VISUAL LOVE ROADMAP -->
+    <!-- ===================================================================== -->
+    <section id="step-4" class="scroll-step-page pt-20 pb-24 px-4 sm:px-6 max-w-5xl mx-auto">
+        <!-- Romantic Hug & Kiss Couple Header Banner -->
+        <div class="text-center mb-10">
+            <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-crimson/25 border border-crimson/50 text-xs font-bold text-white mb-3">
+                <span>💑</span>
+                <span>Happy Love Anniversary My Chellam</span>
+                <span>💋</span>
+            </div>
+            <h1 class="font-script text-5xl sm:text-6xl font-bold text-shimmer">
+                Our Love Story (2024 – Forever)
+            </h1>
+            <div class="mt-4 flex flex-wrap items-center justify-center gap-2.5 text-xs font-semibold text-white">
+                <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-roseSoft/30">🤗 Warm Hugs</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-roseSoft/30">💋 Sweet Kisses</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-roseSoft/30">🛵 Endless Bike Rides</span>
+            </div>
+        </div>
+
+        <!-- 1. Separate Anniversary Background Music Player -->
+        <div class="max-w-xl mx-auto mb-12">
+            <div class="glass-card rounded-3xl p-4 sm:p-5 border border-crimson/55 flex flex-col sm:flex-row items-center justify-between gap-3.5">
+                <div class="flex items-center space-x-3 w-full sm:w-auto">
+                    <button onclick="toggleAnnivSong()" class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-rose-600 to-pink-400 text-white flex items-center justify-center shadow-lg shrink-0">
+                        <i id="anniv-disc-icon" class="fa-solid fa-compact-disc text-2xl animate-spin-disc"></i>
+                    </button>
+                    <div class="min-w-0 flex-1">
+                        <span class="text-[10px] uppercase tracking-wider text-roseSoft font-bold block">Love Anniversary Song</span>
+                        <h3 id="anniv-song-title" class="text-sm font-bold text-white truncate">Our Love Anniversary Song 💋🎵</h3>
+                        <p id="anniv-song-status" class="text-xs text-goldGlow">Ready to play anniversary song</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2 w-full sm:w-auto justify-end">
+                    <button onclick="toggleAnnivSong()" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold text-white">
+                        Play / Pause
+                    </button>
+                    <button onclick="toggleMute('anniv')" id="anniv-mute-btn" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold text-white" title="Mute / Unmute">
+                        <i class="fa-solid fa-volume-high"></i>
+                    </button>
+                    
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. Crisp White Anniversary Love Letter -->
+        <div class="max-w-3xl mx-auto mb-16">
+            <div class="romantic-letter-card rounded-3xl p-7 sm:p-10 relative">
+                <div class="flex items-center justify-between border-b border-white/20 pb-3 mb-5">
+                    <h2 class="font-script text-3xl sm:text-4xl font-bold text-white">
+                        My Anniversary Letter To You 💌
+                    </h2>
+                    <span class="text-2xl">💋💑</span>
+                </div>
+
+                <div id="display-anniv-letter" class="font-serif text-base sm:text-xl leading-relaxed text-white whitespace-pre-line">From 2024 to 2026, every single mile and every single day with you has been pure magic. Whether we are riding together or talking for hours, you make my world complete. Happy Love Anniversary my Thangoo! 💋❤️</div>
+
+                
+            </div>
+        </div>
+
+        <!-- 3. ROADMAP 1: BIKE RIDE ROUTE (இரவிபுதூர் கடை ❤️➡️ மயிலாடி) -->
+        <div class="mb-20">
+            <div class="text-center mb-7">
+                <span class="text-xs uppercase tracking-widest text-goldGlow font-bold">🗺️ OUR SPECIAL LOVE ROUTE</span>
+                <h2 class="font-tamil text-2xl sm:text-4xl font-bold text-white mt-1">
+                    இரவிபுதூர் கடை <span class="text-crimson mx-1.5">❤️➡️</span> மயிலாடி
+                </h2>
+                <p class="text-xs sm:text-sm text-roseSoft mt-1">
+                    Eraviputhoor Kadai to Mylaudy — Boy &amp; Girl riding together on a bike forever 💕
+                </p>
+            </div>
+
+            <div class="glass-card rounded-3xl p-4 sm:p-7 border-2 border-goldGlow/40">
+                <div class="w-full overflow-hidden rounded-2xl bg-gradient-to-br from-[#1b0816] via-[#2b0d23] to-[#140510] p-3 sm:p-6 border border-white/10">
+                    <svg viewBox="0 0 800 310" class="w-full h-auto select-none">
+                        <defs>
+                            <linearGradient id="bikeRoadGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#ff2a6d"></stop>
+                                <stop offset="50%" stop-color="#ffd166"></stop>
+                                <stop offset="100%" stop-color="#ff4d88"></stop>
+                            </linearGradient>
+                            <filter id="neonPin" x="-30%" y="-30%" width="160%" height="160%">
+                                <feGaussianBlur stdDeviation="4" result="blur"></feGaussianBlur>
+                                <feMerge>
+                                    <feMergeNode in="blur"></feMergeNode>
+                                    <feMergeNode in="SourceGraphic"></feMergeNode>
+                                </feMerge>
+                            </filter>
+                        </defs>
+
+                        <!-- Scenery Hills & Stars -->
+                        <path d="M0 255 Q200 175 400 245 T800 220 L800 310 L0 310 Z" fill="rgba(255,42,109,0.1)"></path>
+                        <circle cx="160" cy="60" r="3" fill="#ffd166" opacity="0.7"></circle>
+                        <circle cx="420" cy="40" r="3.5" fill="#ff85a1" opacity="0.8"></circle>
+                        <circle cx="670" cy="55" r="3" fill="#ffd166" opacity="0.7"></circle>
+
+                        <!-- Winding Road Base -->
+                        <path d="M 115 215 C 245 215, 275 105, 405 145 C 535 185, 565 105, 685 125" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="24" stroke-linecap="round"></path>
+                        <path d="M 115 215 C 245 215, 275 105, 405 145 C 535 185, 565 105, 685 125" fill="none" stroke="url(#bikeRoadGrad)" stroke-width="15" stroke-linecap="round"></path>
+                        <path d="M 115 215 C 245 215, 275 105, 405 145 C 535 185, 565 105, 685 125" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" class="road-dash-anim"></path>
+
+                        <!-- ANIMATED BOY & GIRL RIDING ON A MOTORBIKE ALONG THE ROUTE -->
+                        <g filter="url(#neonPin)">
+                            <g transform="translate(-26, -34)">
+                                <circle cx="14" cy="30" r="7" fill="#111" stroke="#ffd166" stroke-width="2.2"></circle>
+                                <circle cx="42" cy="30" r="7" fill="#111" stroke="#ffd166" stroke-width="2.2"></circle>
+                                <path d="M14 30 L25 20 L37 20 L42 30 M25 20 L21 14 M36 20 L39 13" stroke="#ff2a6d" stroke-width="3" fill="none" stroke-linecap="round"></path>
+                                <circle cx="43" cy="17" r="2.5" fill="#ffd166"></circle>
+                                <!-- Girl Pillion Rider -->
+                                <circle cx="20" cy="9" r="4.5" fill="#ffccd5"></circle>
+                                <path d="M16 11 Q13 16 15 20" stroke="#1a0a14" stroke-width="2.5" fill="none"></path>
+                                <path d="M17 14 L23 14 L22 22 L17 22 Z" fill="#ff4d88"></path>
+                                <!-- Boy Rider -->
+                                <circle cx="31" cy="8" r="4.5" fill="#ffe5d9"></circle>
+                                <path d="M28 13 L34 13 L35 21 L28 21 Z" fill="#38bdf8"></path>
+                                <text x="25" y="-2" font-size="13" text-anchor="middle">💖</text>
+                            </g>
+                            <animateMotion dur="7.5s" repeatCount="indefinite" rotate="auto" path="M 115 215 C 245 215, 275 105, 405 145 C 535 185, 565 105, 685 125"></animateMotion>
+                        </g>
+
+                        <!-- START PIN: இரவிபுதூர் கடை -->
+                        <g transform="translate(115, 215)" filter="url(#neonPin)">
+                            <circle cx="0" cy="0" r="13" fill="#ff2a6d" stroke="#ffd166" stroke-width="3"></circle>
+                            <text x="0" y="-22" font-size="22" text-anchor="middle">📍</text>
+                            <rect x="-92" y="18" width="184" height="44" rx="12" fill="rgba(16,5,13,0.94)" stroke="#ff2a6d" stroke-width="1.5"></rect>
+                            <text x="0" y="37" font-family="Noto Sans Tamil, sans-serif" font-size="13" font-weight="bold" fill="#ffd166" text-anchor="middle">இரவிபுதூர் கடை</text>
+                            <text x="0" y="53" font-family="Poppins, sans-serif" font-size="10" fill="#ffffff" text-anchor="middle">Start • Eraviputhoor Kadai</text>
+                        </g>
+
+                        <!-- DESTINATION PIN: மயிலாடி -->
+                        <g transform="translate(685, 125)" filter="url(#neonPin)">
+                            <circle cx="0" cy="0" r="13" fill="#ff2a6d" stroke="#ffd166" stroke-width="3"></circle>
+                            <text x="0" y="-22" font-size="22" text-anchor="middle">🏁</text>
+                            <rect x="-80" y="18" width="160" height="44" rx="12" fill="rgba(16,5,13,0.94)" stroke="#ffd166" stroke-width="1.5"></rect>
+                            <text x="0" y="37" font-family="Noto Sans Tamil, sans-serif" font-size="14" font-weight="bold" fill="#ffd166" text-anchor="middle">மயிலாடி</text>
+                            <text x="0" y="53" font-family="Poppins, sans-serif" font-size="10" fill="#ffffff" text-anchor="middle">Destination • Mylaudy ❤️</text>
+                        </g>
+                    </svg>
+                </div>
+
+                <!-- Editable Milestone Cards Below Bike Map -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
+                    <div class="p-4 rounded-2xl bg-white/5 border border-roseSoft/25">
+                        <span class="text-xs font-bold text-goldGlow">📍 Start: இரவிபுதூர் கடை</span>
+                        <p id="route-note-1" class="text-xs sm:text-sm text-white mt-1.5">Where our sweet bike rides begin — waiting for you with a big smile!</p>
+                        
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-white/5 border border-goldGlow/30">
+                        <span class="text-xs font-bold text-roseSoft">🛵 Together On The Road</span>
+                        <p id="route-note-2" class="text-xs sm:text-sm text-white mt-1.5">Every breeze and every mile feels like heaven when you hold onto me.</p>
+                        
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-white/5 border border-roseSoft/25">
+                        <span class="text-xs font-bold text-pink-400">❤️ Destination: மயிலாடி</span>
+                        <p id="route-note-3" class="text-xs sm:text-sm text-white mt-1.5">Our happy destination together — இரவிபுதூர் கடை to மயிலாடி forever!</p>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. ROADMAP 2: ORIGINAL VISUAL ANIMATED LOVE STORY ROADMAP (2024 – FOREVER) -->
+        <div class="mb-20">
+            <div class="text-center mb-8">
+                <span class="text-xs uppercase tracking-widest text-roseSoft font-bold">💖 Our Real Love Journey</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-1">
+                    Our Love Story Roadmap: <span class="text-goldGlow">2024 – Forever</span>
+                </h2>
+                <p class="text-xs sm:text-sm text-white/90 mt-1">
+                    From walking into college to walking hand in hand forever ✨
+                </p>
+            </div>
+
+            <div class="glass-card rounded-3xl p-4 sm:p-7 border-2 border-crimson/45 space-y-6">
+                <!-- Interactive Visual Animated SVG Story Map (Clean Original Emoji Style) -->
+                <div class="w-full overflow-hidden rounded-2xl bg-gradient-to-b from-[#1c0818] via-[#260b20] to-[#130510] p-3 sm:p-5 border border-white/10">
+                    <svg viewBox="0 0 820 560" class="w-full h-auto select-none">
+                        <defs>
+                            <linearGradient id="storyPathGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#38bdf8"></stop>
+                                <stop offset="35%" stop-color="#ff2a6d"></stop>
+                                <stop offset="70%" stop-color="#ffd166"></stop>
+                                <stop offset="100%" stop-color="#ff4d88"></stop>
+                            </linearGradient>
+                            <filter id="storyGlow" x="-30%" y="-30%" width="160%" height="160%">
+                                <feGaussianBlur stdDeviation="4" result="blur"></feGaussianBlur>
+                                <feMerge>
+                                    <feMergeNode in="blur"></feMergeNode>
+                                    <feMergeNode in="SourceGraphic"></feMergeNode>
+                                </feMerge>
+                            </filter>
+                        </defs>
+
+                        <!-- Decorative Twinkling Stars & Hearts -->
+                        <text x="70" y="55" font-size="18" opacity="0.7">✨</text>
+                        <text x="730" y="65" font-size="18" opacity="0.7">💖</text>
+                        <text x="80" y="300" font-size="18" opacity="0.7">🌹</text>
+                        <text x="740" y="310" font-size="18" opacity="0.7">✨</text>
+                        <text x="80" y="510" font-size="18" opacity="0.7">💍</text>
+
+                        <!-- Winding S-Curve Love Story Road -->
+                        <path d="M 130 95 L 410 95 C 620 95, 680 120, 680 185 C 680 250, 620 275, 410 275 L 220 275 C 120 275, 110 350, 180 410 C 240 460, 460 465, 680 465" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="26" stroke-linecap="round"></path>
+
+                        <path d="M 130 95 L 410 95 C 620 95, 680 120, 680 185 C 680 250, 620 275, 410 275 L 220 275 C 120 275, 110 350, 180 410 C 240 460, 460 465, 680 465" fill="none" stroke="url(#storyPathGrad)" stroke-width="14" stroke-linecap="round"></path>
+
+                        <path d="M 130 95 L 410 95 C 620 95, 680 120, 680 185 C 680 250, 620 275, 410 275 L 220 275 C 120 275, 110 350, 180 410 C 240 460, 460 465, 680 465" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" class="road-dash-anim"></path>
+
+                        <!-- STAGE 1 TO STAGE 3 ANIMATED SOLO BOY WALKING (🚶‍♂️) -->
+                        <g filter="url(#storyGlow)">
+                            <circle cx="0" cy="-20" r="18" fill="rgba(56, 189, 248, 0.25)" stroke="#38bdf8" stroke-width="2"></circle>
+                            <text x="0" y="-14" font-size="24" text-anchor="middle">🚶‍♂️</text>
+                            <text x="0" y="-42" font-size="13" text-anchor="middle">💭❤️</text>
+                            <animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;0.38;0.42;0.44;1" dur="14s" repeatCount="indefinite"></animate>
+                            <animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0.46;0.46;1" keyTimes="0;0.42;0.44;1" calcMode="linear" path="M 130 95 L 410 95 C 620 95, 680 120, 680 185 C 680 250, 620 275, 410 275 L 220 275 C 120 275, 110 350, 180 410 C 240 460, 460 465, 680 465"></animateMotion>
+                        </g>
+
+                        <!-- STAGE 4 TO STAGE 6 ANIMATED COUPLE WALKING HAND-IN-HAND (👫) -->
+                        <g filter="url(#storyGlow)" opacity="0">
+                            <rect x="-24" y="-42" width="48" height="38" rx="19" fill="rgba(255, 42, 109, 0.3)" stroke="#ffd166" stroke-width="2"></rect>
+                            <text x="0" y="-16" font-size="25" text-anchor="middle">👫</text>
+                            <text x="0" y="-48" font-size="14" text-anchor="middle">💖</text>
+                            <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.42;0.45;1" dur="14s" repeatCount="indefinite"></animate>
+                            <animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0.46;1" keyTimes="0;0.44;1" calcMode="linear" path="M 130 95 L 410 95 C 620 95, 680 120, 680 185 C 680 250, 620 275, 410 275 L 220 275 C 120 275, 110 350, 180 410 C 240 460, 460 465, 680 465"></animateMotion>
+                        </g>
+
+                        <!-- STOP 1: 1. College Entry (2024) -->
+                        <g transform="translate(130, 95)" filter="url(#storyGlow)">
+                            <circle cx="0" cy="0" r="15" fill="#38bdf8" stroke="#ffffff" stroke-width="3"></circle>
+                            <text x="0" y="-24" font-size="25" text-anchor="middle">🚶‍♂️🏫</text>
+                            <rect x="-85" y="20" width="170" height="46" rx="12" fill="rgba(15,6,14,0.95)" stroke="#38bdf8" stroke-width="1.5"></rect>
+                            <text x="0" y="39" font-family="Poppins, sans-serif" font-size="11" font-weight="bold" fill="#38bdf8" text-anchor="middle">1. College Entry (2024)</text>
+                            <text x="0" y="55" font-family="Poppins, sans-serif" font-size="9.5" fill="#ffffff" text-anchor="middle">Boy walks into college</text>
+                        </g>
+
+                        <!-- STOP 2: 2. Love at First Sight -->
+                        <g transform="translate(410, 95)" filter="url(#storyGlow)">
+                            <circle cx="0" cy="0" r="15" fill="#ff2a6d" stroke="#ffd166" stroke-width="3"></circle>
+                            <text x="0" y="-24" font-size="25" text-anchor="middle">👧😍</text>
+                            <rect x="-92" y="20" width="184" height="46" rx="12" fill="rgba(15,6,14,0.95)" stroke="#ff2a6d" stroke-width="1.5"></rect>
+                            <text x="0" y="39" font-family="Poppins, sans-serif" font-size="11" font-weight="bold" fill="#ffd166" text-anchor="middle">2. Love at First Sight</text>
+                            <text x="0" y="55" font-family="Poppins, sans-serif" font-size="9.5" fill="#ffffff" text-anchor="middle">Saw her &amp; fell deeply in love</text>
+                        </g>
+
+                        <!-- STOP 3: 3. 22 October 2024 -->
+                        <g transform="translate(655, 220)" filter="url(#storyGlow)">
+                            <circle cx="0" cy="0" r="15" fill="#ffd166" stroke="#ff2a6d" stroke-width="3"></circle>
+                            <text x="0" y="-24" font-size="25" text-anchor="middle">🌹💬</text>
+                            <rect x="-98" y="20" width="196" height="46" rx="12" fill="rgba(15,6,14,0.95)" stroke="#ffd166" stroke-width="1.5"></rect>
+                            <text x="0" y="39" font-family="Poppins, sans-serif" font-size="11" font-weight="bold" fill="#ffd166" text-anchor="middle">3. 22 October 2024</text>
+                            <text x="0" y="55" font-family="Poppins, sans-serif" font-size="9.5" fill="#ffffff" text-anchor="middle">Spoke &amp; proposed with love</text>
+                        </g>
+
+                        <!-- STOP 4: 4. 02 December 2024 — YES! -->
+                        <g transform="translate(275, 275)" filter="url(#storyGlow)">
+                            <circle cx="0" cy="0" r="16" fill="#ff2a6d" stroke="#ffffff" stroke-width="3"></circle>
+                            <text x="0" y="-24" font-size="25" text-anchor="middle">👫💕</text>
+                            <rect x="-105" y="20" width="210" height="48" rx="12" fill="rgba(45,10,32,0.96)" stroke="#ff2a6d" stroke-width="2"></rect>
+                            <text x="0" y="39" font-family="Poppins, sans-serif" font-size="11" font-weight="bold" fill="#ffd166" text-anchor="middle">4. 02 December 2024 — YES!</text>
+                            <text x="0" y="56" font-family="Poppins, sans-serif" font-size="9.5" fill="#ffffff" text-anchor="middle">Accepted &amp; walking hand in hand</text>
+                        </g>
+
+                        <!-- STOP 5: 5. 2025 — 1st Anniversary -->
+                        <g transform="translate(285, 455)" filter="url(#storyGlow)">
+                            <circle cx="0" cy="0" r="15" fill="#a855f7" stroke="#ffd166" stroke-width="3"></circle>
+                            <text x="0" y="-24" font-size="26" text-anchor="middle">🎉🥂</text>
+                            <rect x="-92" y="20" width="184" height="46" rx="12" fill="rgba(15,6,14,0.95)" stroke="#a855f7" stroke-width="1.5"></rect>
+                            <text x="0" y="39" font-family="Poppins, sans-serif" font-size="11" font-weight="bold" fill="#e9d5ff" text-anchor="middle">5. 2025 — 1st Anniversary</text>
+                            <text x="0" y="55" font-family="Poppins, sans-serif" font-size="9.5" fill="#ffffff" text-anchor="middle">Celebrated 1 year of pure love</text>
+                        </g>
+
+                        <!-- STOP 6: 6. 2026 & Forever Together -->
+                        <g transform="translate(660, 465)" filter="url(#storyGlow)">
+                            <circle cx="0" cy="0" r="16" fill="#ff2a6d" stroke="#ffd166" stroke-width="3"></circle>
+                            <text x="0" y="-24" font-size="26" text-anchor="middle">💍❤️</text>
+                            <rect x="-98" y="20" width="196" height="46" rx="12" fill="rgba(45,10,32,0.96)" stroke="#ffd166" stroke-width="2"></rect>
+                            <text x="0" y="39" font-family="Poppins, sans-serif" font-size="11" font-weight="bold" fill="#ffd166" text-anchor="middle">6. 2026 &amp; Forever Together</text>
+                            <text x="0" y="55" font-family="Poppins, sans-serif" font-size="9.5" fill="#ffffff" text-anchor="middle">Celebrating every year of life</text>
+                        </g>
+                    </svg>
+                </div>
+
+                <!-- Clean 3-Card Summary of Our Love Story Milestones -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="p-4 rounded-2xl bg-white/5 border border-roseSoft/25">
+                        <div class="text-xs font-bold text-goldGlow mb-1">🏫 2024 • College &amp; Proposal</div>
+                        <p class="text-xs sm:text-sm text-white leading-relaxed">
+                            Met at college in 2024, fell in love at first sight, and proposed from the heart on <strong class="text-goldGlow">22 October 2024</strong>.
+                        </p>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-white/5 border border-crimson/40">
+                        <div class="text-xs font-bold text-roseSoft mb-1">👫 02.12.2024 • She Said Yes!</div>
+                        <p class="text-xs sm:text-sm text-white leading-relaxed">
+                            After sweet conversations, she accepted on <strong class="text-goldGlow">2 December 2024</strong> — walking hand in hand happily ever since!
+                        </p>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-white/5 border border-goldGlow/35">
+                        <div class="text-xs font-bold text-goldGlow mb-1">♾️ 2025, 2026 &amp; Forever</div>
+                        <p class="text-xs sm:text-sm text-white leading-relaxed">
+                            Celebrated our <strong class="text-roseSoft">1st Anniversary in 2025</strong>, celebrating <strong class="text-goldGlow">2026</strong> now, and celebrating forever together!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. 2024, 2025, 2026 MEMORY LANE TIMELINE (Photos & Videos) -->
+        <div class="mb-16">
+            <div class="text-center mb-10">
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">
+                    2024 – 2026 Memory Lane <span class="text-goldGlow">📸🎬</span>
+                </h2>
+                <p class="text-xs sm:text-sm text-roseSoft mt-1">
+                    Our favorite photos &amp; videos from each year (Saved Permanently)
+                </p>
+            </div>
+
+            <div class="space-y-12">
+                <!-- 2024 -->
+                <div class="glass-card rounded-3xl p-5 sm:p-6 border border-roseSoft/25">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <h3 class="font-serif text-2xl font-bold text-white">2024 — Where Our Story Began 🌱</h3>
+                        
+                    </div>
+                    <p id="year-desc-2024" class="text-xs sm:text-sm text-roseSoft mb-4">From first glances at college to 02.12.2024 — our unforgettable beginning.</p>
+                    
+                    <div id="timeline-2024" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <div class="col-span-full rounded-2xl p-4 text-center border border-dashed border-roseSoft/25 bg-black/25">
+                        <p class="text-xs sm:text-sm text-white/80">✨ Add 2024 photos &amp; videos in Creator Edit Mode 💖</p>
+                    </div>
+                </div>
+                </div>
+
+                <!-- 2025 -->
+                <div class="glass-card rounded-3xl p-5 sm:p-6 border border-goldGlow/25">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <h3 class="font-serif text-2xl font-bold text-white">2025 — First Anniversary &amp; Endless Rides 💞</h3>
+                        
+                    </div>
+                    <p id="year-desc-2025" class="text-xs sm:text-sm text-roseSoft mb-4">Celebrating one full year of love, laughter, and countless memories together.</p>
+                    
+                    <div id="timeline-2025" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <div class="col-span-full rounded-2xl p-4 text-center border border-dashed border-roseSoft/25 bg-black/25">
+                        <p class="text-xs sm:text-sm text-white/80">✨ Add 2025 photos &amp; videos in Creator Edit Mode 💖</p>
+                    </div>
+                </div>
+                </div>
+
+                <!-- 2026 -->
+                <div class="glass-card rounded-3xl p-5 sm:p-6 border border-pink-400/30">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <h3 class="font-serif text-2xl font-bold text-white">2026 — Celebrating Love &amp; Forever 💍</h3>
+                        
+                    </div>
+                    <p id="year-desc-2026" class="text-xs sm:text-sm text-roseSoft mb-4">Growing closer every single day into 2026 and all the years ahead.</p>
+                    
+                    <div id="timeline-2026" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <div class="col-span-full rounded-2xl p-4 text-center border border-dashed border-roseSoft/25 bg-black/25">
+                        <p class="text-xs sm:text-sm text-white/80">✨ Add 2026 photos &amp; videos in Creator Edit Mode 💖</p>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Button to Step 5 Finale -->
+        <div class="text-center">
+            <button onclick="goToStep(5)" class="px-8 py-4 rounded-full bg-gradient-to-r from-pink-500 via-crimson to-amber-400 text-white font-bold text-base sm:text-lg shadow-2xl active:scale-95 transition-all inline-flex items-center space-x-3">
+                <span>Next: Final Surprise 🧸</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- STEP 5: PINK HEART & TEDDY BEAR FINALE PAGE                           -->
+    <!-- ===================================================================== -->
+    <section id="step-5" class="scroll-step-page min-h-screen pink-heart-finale text-rose-950 pt-20 pb-16 px-4">
+        <div class="max-w-2xl mx-auto min-h-[82vh] flex flex-col items-center justify-center relative z-10">
+
+            <!-- Cute Animated Teddy Bears Trio -->
+            <div class="flex items-end justify-center gap-4 sm:gap-8 mb-6">
+                <!-- Left Teddy -->
+                <div class="w-24 h-24 sm:w-32 sm:h-32 animate-wiggle">
+                    <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-lg">
+                        <circle cx="30" cy="32" r="16" fill="#c68642"></circle>
+                        <circle cx="30" cy="32" r="9" fill="#f1c27d"></circle>
+                        <circle cx="90" cy="32" r="16" fill="#c68642"></circle>
+                        <circle cx="90" cy="32" r="9" fill="#f1c27d"></circle>
+                        <circle cx="60" cy="65" r="40" fill="#c68642"></circle>
+                        <ellipse cx="60" cy="75" rx="18" ry="14" fill="#f1c27d"></ellipse>
+                        <circle cx="46" cy="56" r="4.5" fill="#2b121d"></circle>
+                        <circle cx="74" cy="56" r="4.5" fill="#2b121d"></circle>
+                        <ellipse cx="60" cy="70" rx="6" ry="4" fill="#2b121d"></ellipse>
+                        <path d="M53 78 Q60 84 67 78" stroke="#2b121d" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+                        <circle cx="35" cy="68" r="6" fill="#ff758f" opacity="0.65"></circle>
+                        <circle cx="85" cy="68" r="6" fill="#ff758f" opacity="0.65"></circle>
+                    </svg>
+                </div>
+
+                <!-- Center Big Teddy -->
+                <div class="w-32 h-32 sm:w-44 sm:h-44 animate-float">
+                    <svg viewBox="0 0 140 140" class="w-full h-full drop-shadow-xl">
+                        <circle cx="35" cy="35" r="18" fill="#a96a38"></circle>
+                        <circle cx="35" cy="35" r="10" fill="#e0ac69"></circle>
+                        <circle cx="105" cy="35" r="18" fill="#a96a38"></circle>
+                        <circle cx="105" cy="35" r="10" fill="#e0ac69"></circle>
+                        <circle cx="70" cy="72" r="46" fill="#a96a38"></circle>
+                        <ellipse cx="70" cy="84" rx="20" ry="15" fill="#e0ac69"></ellipse>
+                        <circle cx="53" cy="62" r="5" fill="#2b121d"></circle>
+                        <circle cx="87" cy="62" r="5" fill="#2b121d"></circle>
+                        <ellipse cx="70" cy="78" rx="7" ry="5" fill="#2b121d"></ellipse>
+                        <path d="M62 87 Q70 94 78 87" stroke="#2b121d" stroke-width="3" fill="none" stroke-linecap="round"></path>
+                        <polygon points="70,115 54,107 54,123" fill="#ff2a6d"></polygon>
+                        <polygon points="70,115 86,107 86,123" fill="#ff2a6d"></polygon>
+                        <circle cx="70" cy="115" r="5" fill="#ffd166"></circle>
+                    </svg>
+                </div>
+
+                <!-- Right Teddy -->
+                <div class="w-24 h-24 sm:w-32 sm:h-32 animate-wiggle" style="animation-delay: 0.9s;">
+                    <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-lg">
+                        <circle cx="30" cy="32" r="16" fill="#c68642"></circle>
+                        <circle cx="30" cy="32" r="9" fill="#f1c27d"></circle>
+                        <circle cx="90" cy="32" r="16" fill="#c68642"></circle>
+                        <circle cx="90" cy="32" r="9" fill="#f1c27d"></circle>
+                        <circle cx="60" cy="65" r="40" fill="#c68642"></circle>
+                        <ellipse cx="60" cy="75" rx="18" ry="14" fill="#f1c27d"></ellipse>
+                        <circle cx="46" cy="56" r="4.5" fill="#2b121d"></circle>
+                        <circle cx="74" cy="56" r="4.5" fill="#2b121d"></circle>
+                        <ellipse cx="60" cy="70" rx="6" ry="4" fill="#2b121d"></ellipse>
+                        <path d="M53 78 Q60 84 67 78" stroke="#2b121d" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+                        <circle cx="35" cy="68" r="6" fill="#ff758f" opacity="0.65"></circle>
+                        <circle cx="85" cy="68" r="6" fill="#ff758f" opacity="0.65"></circle>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Sweet Closing Card -->
+            <div class="bg-white/92 backdrop-blur-md rounded-3xl p-7 sm:p-11 text-center border-2 border-rose-400 shadow-2xl w-full">
+                <div class="text-4xl mb-3">🧸💖💋🧸</div>
+                <h1 class="font-script text-5xl sm:text-6xl font-bold text-rose-600 mb-4">
+                    Forever Yours, Thangoo
+                </h1>
+                <p id="display-finale-msg" class="font-serif text-lg sm:text-2xl text-rose-950 leading-relaxed mb-6">Happy 20th Birthday &amp; Happy Love Anniversary my Chellam! From our college days to இரவிபுதூர் கடை to மயிலாடி and everywhere in life, my heart belongs only to you. I love you forever! 🧸💕</p>
+
+                
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                    <button onclick="burstPopEmojis(['🧸', '💖', '💋', '💕', '🥰'])" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-gradient-to-r from-rose-500 to-pink-600 text-white font-bold text-sm sm:text-base shadow-lg active:scale-95 transition-all">
+                        Send Teddy Hugs &amp; Kisses 💖💋
+                    </button>
+                    <button onclick="goToStep(1)" class="w-full sm:w-auto px-5 py-3.5 rounded-full bg-rose-50 hover:bg-rose-100 text-rose-700 font-bold text-xs sm:text-sm border border-rose-300 transition-all">
+                        Replay From Start ↺
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- CREATOR-ONLY EDIT MODE & LOCKED SHAREABLE HTML EXPORT                 -->
+    <!-- ===================================================================== -->
+    
+
+    <!-- Compact Floating Creator Toolbar -->
+    
+
+    <!-- Creator PIN Modal -->
+    
+
+    <!-- Lightbox for Fullscreen Image Viewing -->
+    <div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-lg items-center justify-center p-4" onclick="closeLightbox(event)">
+        <button onclick="closeLightbox(event, true)" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/15 text-white flex items-center justify-center text-lg">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div id="lightbox-body" class="max-w-3xl max-h-[85vh] w-full flex flex-col items-center justify-center"></div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast-msg" class="fixed top-14 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full glass-card border border-goldGlow text-xs sm:text-sm font-semibold text-white shadow-2xl">Creator Mode Unlocked! Everything auto-saves permanently ✨</div>
+
+    <!-- Embedded State Container for Standalone Locked Export -->
+    <script id="embedded-keepsake-state" type="application/json">{"bdaySongName":"Chellam 20th Birthday Song 🎵","bdaySongUrl":"","annivSongName":"Our Love Anniversary Song 💋🎵","annivSongUrl":"","bdayPhotos":["","",""],"bdayCaptions":["Happy 20th Birthday Thangoo! 💖","My Favorite Smile Forever 🥰✨","20 Years of Pure Magic 🎂💕"],"bdayLetter":{"salutation":"To My Dearest Chellam,","body":"Happy 20th Birthday Thangoo! 🎂❤️\n\nToday you step into a brand new chapter of your life, and I am so grateful to celebrate it with you. Thank you for being my happiness, my peace, and my favorite person in this entire world. May this 20th year bring you endless smiles and everything your heart wishes for!","signoff":"Forever Yours"},"annivLetter":"From 2024 to 2026, every single mile and every single day with you has been pure magic. Whether we are riding together or talking for hours, you make my world complete. Happy Love Anniversary my Thangoo! 💋❤️","routeNotes":["Where our sweet bike rides begin — waiting for you with a big smile!","Every breeze and every mile feels like heaven when you hold onto me.","Our happy destination together — இரவிபுதூர் கடை to மயிலாடி forever!"],"yearDescriptions":{"2024":"From first glances at college to 02.12.2024 — our unforgettable beginning.","2025":"Celebrating one full year of love, laughter, and countless memories together.","2026":"Growing closer every single day into 2026 and all the years ahead."},"memories":{"2024":[],"2025":[],"2026":[]},"finaleMsg":"Happy 20th Birthday & Happy Love Anniversary my Chellam! From our college days to இரவிபுதூர் கடை to மயிலாடி and everywhere in life, my heart belongs only to you. I love you forever! 🧸💕"}</script>
+
+    <script>
+        /* =====================================================================
+           1. PERMANENT INDEXEDDB STORAGE & STATE MANAGEMENT
+           ===================================================================== */
+        const DB_NAME = 'ForMyThangoo_Permanent_DB';
+        const STORE_NAME = 'keepsakeStore';
+        const CREATOR_PIN = '2122026';
+
+        // Flips to true inside exported shareable file so recipients can NEVER edit
+        const IS_EXPORTED_LOCKED_FILE = true;
+
+        let state = {
+            bdaySongName: 'Chellam 20th Birthday Song 🎵',
+            bdaySongUrl: '',
+            annivSongName: 'Our Love Anniversary Song 💋🎵',
+            annivSongUrl: '',
+            bdayPhotos: ['', '', ''],
+            bdayCaptions: [
+                'Happy 20th Birthday Thangoo! 💖',
+                'My Favorite Smile Forever 🥰✨',
+                '20 Years of Pure Magic 🎂💕'
+            ],
+            bdayLetter: {
+                salutation: 'To My Dearest Chellam,',
+                body: `Happy 20th Birthday Thangoo! 🎂❤️\n\nToday you step into a brand new chapter of your life, and I am so grateful to celebrate it with you. Thank you for being my happiness, my peace, and my favorite person in this entire world. May this 20th year bring you endless smiles and everything your heart wishes for!`,
+                signoff: 'Forever Yours'
+            },
+            annivLetter: `From 2024 to 2026, every single mile and every single day with you has been pure magic. Whether we are riding together or talking for hours, you make my world complete. Happy Love Anniversary my Thangoo! 💋❤️`,
+            routeNotes: [
+                'Where our sweet bike rides begin — waiting for you with a big smile!',
+                'Every breeze and every mile feels like heaven when you hold onto me.',
+                'Our happy destination together — இரவிபுதூர் கடை to மயிலாடி forever!'
+            ],
+            yearDescriptions: {
+                '2024': 'From first glances at college to 02.12.2024 — our unforgettable beginning.',
+                '2025': 'Celebrating one full year of love, laughter, and countless memories together.',
+                '2026': 'Growing closer every single day into 2026 and all the years ahead.'
+            },
+            memories: {
+                '2024': [],
+                '2025': [],
+                '2026': []
+            },
+            finaleMsg: `Happy 20th Birthday & Happy Love Anniversary my Chellam! From our college days to இரவிபுதூர் கடை to மயிலாடி and everywhere in life, my heart belongs only to you. I love you forever! 🧸💕`
+        };
+
+        let isCreatorUnlocked = false;
+        let currentStep = 1;
+
+        function createFallbackCard(title, emoji, c1, c2) {
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750">
+                <defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/></linearGradient></defs>
+                <rect width="600" height="750" fill="url(#bg)"/>
+                <circle cx="300" cy="310" r="110" fill="rgba(255,255,255,0.12)"/>
+                <text x="300" y="345" font-size="100" text-anchor="middle">${emoji}</text>
+                <text x="300" y="485" font-family="Georgia, serif" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="bold">${title}</text>
+                <text x="300" y="525" font-family="sans-serif" font-size="16" fill="#ffd166" text-anchor="middle">Unlock Creator Mode (🔒) to add photo</text>
+            </svg>`;
+            return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+        }
+
+        const fallbackPhotos = [
+            createFallbackCard('Happy 20th Birthday!', '🎂', '#590d34', '#180512'),
+            createFallbackCard('My Chellam 💖', '🐼', '#420d3d', '#15051a'),
+            createFallbackCard('Sweet Memories ✨', '🧸', '#631130', '#1a0613')
+        ];
+
+        function openDB() {
+            return new Promise((resolve, reject) => {
+                const req = indexedDB.open(DB_NAME, 1);
+                req.onupgradeneeded = (e) => {
+                    const db = e.target.result;
+                    if (!db.objectStoreNames.contains(STORE_NAME)) {
+                        db.createObjectStore(STORE_NAME);
+                    }
+                };
+                req.onsuccess = () => resolve(req.result);
+                req.onerror = () => reject(req.error);
+            });
+        }
+
+        async function persistState() {
+            if (IS_EXPORTED_LOCKED_FILE) return;
+            try {
+                const db = await openDB();
+                return new Promise((resolve) => {
+                    const tx = db.transaction(STORE_NAME, 'readwrite');
+                    tx.objectStore(STORE_NAME).put(state, 'thangooKeepsake');
+                    tx.oncomplete = () => resolve();
+                    tx.onerror = () => resolve();
+                });
+            } catch (e) {}
+        }
+
+        async function restoreState() {
+            const embeddedScript = document.getElementById('embedded-keepsake-state');
+            if (embeddedScript && embeddedScript.textContent.trim() !== 'null') {
+                try {
+                    const parsed = JSON.parse(embeddedScript.textContent);
+                    if (parsed) {
+                        state = { ...state, ...parsed };
+                        return;
+                    }
+                } catch (e) {}
+            }
+
+            try {
+                const db = await openDB();
+                return new Promise((resolve) => {
+                    const tx = db.transaction(STORE_NAME, 'readonly');
+                    const req = tx.objectStore(STORE_NAME).get('thangooKeepsake');
+                    req.onsuccess = () => {
+                        if (req.result) state = { ...state, ...req.result };
+                        resolve();
+                    };
+                    req.onerror = () => resolve();
+                });
+            } catch (e) {}
+        }
+
+        /* =====================================================================
+           2. RENDER UI
+           ===================================================================== */
+        function renderUI() {
+            // Songs
+            document.getElementById('bday-song-title').textContent = state.bdaySongName;
+            const bdayAudio = document.getElementById('bday-audio');
+            if (state.bdaySongUrl && bdayAudio.src !== state.bdaySongUrl) {
+                bdayAudio.src = state.bdaySongUrl;
+            }
+
+            document.getElementById('anniv-song-title').textContent = state.annivSongName;
+            const annivAudio = document.getElementById('anniv-audio');
+            if (state.annivSongUrl && annivAudio.src !== state.annivSongUrl) {
+                annivAudio.src = state.annivSongUrl;
+            }
+
+            // 3 Birthday Photos
+            for (let i = 0; i < 3; i++) {
+                document.getElementById(`bday-img-${i}`).src = state.bdayPhotos[i] || fallbackPhotos[i];
+                document.getElementById(`bday-cap-${i}`).textContent = state.bdayCaptions[i];
+                document.getElementById(`input-bday-cap-${i}`).value = state.bdayCaptions[i];
+            }
+
+            // Birthday Letter
+            document.getElementById('display-bday-salutation').textContent = state.bdayLetter.salutation;
+            document.getElementById('display-bday-letter').textContent = state.bdayLetter.body;
+            document.getElementById('display-bday-signoff').textContent = state.bdayLetter.signoff;
+
+            document.getElementById('edit-bday-salutation').value = state.bdayLetter.salutation;
+            document.getElementById('edit-bday-letter').value = state.bdayLetter.body;
+            document.getElementById('edit-bday-signoff').value = state.bdayLetter.signoff;
+
+            // Anniversary Letter
+            document.getElementById('display-anniv-letter').textContent = state.annivLetter;
+            document.getElementById('edit-anniv-letter').value = state.annivLetter;
+
+            // Route Notes
+            for (let i = 0; i < 3; i++) {
+                document.getElementById(`route-note-${i + 1}`).textContent = state.routeNotes[i];
+                document.getElementById(`input-route-${i + 1}`).value = state.routeNotes[i];
+            }
+
+            // Year Descriptions & Media
+            ['2024', '2025', '2026'].forEach(year => {
+                document.getElementById(`year-desc-${year}`).textContent = state.yearDescriptions[year];
+                document.getElementById(`input-year-desc-${year}`).value = state.yearDescriptions[year];
+                renderTimelineYear(year);
+            });
+
+            // Finale Message
+            document.getElementById('display-finale-msg').textContent = state.finaleMsg;
+            document.getElementById('edit-finale-msg').value = state.finaleMsg;
+
+            applyCreatorLockVisibility();
+        }
+
+        function renderTimelineYear(year) {
+            const container = document.getElementById(`timeline-${year}`);
+            const list = state.memories[year] || [];
+            container.innerHTML = '';
+
+            if (list.length === 0) {
+                container.innerHTML = `
+                    <div class="col-span-full rounded-2xl p-4 text-center border border-dashed border-roseSoft/25 bg-black/25">
+                        <p class="text-xs sm:text-sm text-white/80">✨ Add ${year} photos & videos in Creator Edit Mode 💖</p>
+                    </div>
+                `;
+                return;
+            }
+
+            list.forEach((item, idx) => {
+                const card = document.createElement('div');
+                card.className = 'rounded-2xl overflow-hidden relative border border-white/20 bg-black/50 shadow-lg';
+                const safeCap = (item.caption || '').replace(/'/g, "\\'");
+
+                const mediaHtml = item.type === 'video'
+                    ? `<video src="${item.src}" controls playsinline class="w-full h-56 object-cover bg-black"></video>`
+                    : `<img src="${item.src}" alt="${year} Memory" onclick="openLightbox('${item.src}', '${safeCap}')" class="w-full h-56 object-cover cursor-pointer">`;
+
+                card.innerHTML = `
+                    <div class="relative overflow-hidden">
+                        ${mediaHtml}
+                        <button onclick="removeTimelineItem('${year}', ${idx})" class="creator-only ${isCreatorUnlocked ? '' : 'hidden'} absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-rose-600 text-white text-xs flex items-center justify-center shadow-lg">
+                            <i class="fa-solid fa-trash"></i>
+                        </button>
+                    </div>
+                    <div class="p-3.5 text-center">
+                        <p class="font-script text-xl text-white">${item.caption || `${year} Special Memory 💕`}</p>
+                        <input type="text" value="${(item.caption || '').replace(/"/g, '&quot;')}" onchange="editTimelineCaption('${year}', ${idx}, this.value)"
+                            class="creator-only ${isCreatorUnlocked ? '' : 'hidden'} mt-2 w-full px-2.5 py-1 rounded-lg bg-black/70 border border-white/25 text-xs text-center text-white">
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        /* =====================================================================
+           3. STEP NAVIGATION & PASSWORD LOCKS
+           ===================================================================== */
+        function goToStep(stepNum) {
+            document.querySelectorAll('.fixed-lock-screen, .scroll-step-page').forEach(el => {
+                el.classList.remove('active');
+            });
+
+            const target = document.getElementById(`step-${stepNum}`);
+            if (target) {
+                target.classList.add('active');
+                currentStep = stepNum;
+                window.scrollTo({ top: 0, behavior: 'instant' });
+            }
+
+            // Lock body scroll on Fixed Lock Screens (Steps 1 & 3) so screen stays centered
+            if (stepNum === 1 || stepNum === 3) {
+                document.body.style.overflow = 'hidden';
+            } else {
+                document.body.style.overflow = 'auto';
+            }
+
+            // Update Progress Dots & Label
+            document.getElementById('step-label').textContent = `Step ${stepNum} / 5`;
+            for (let i = 1; i <= 5; i++) {
+                const dot = document.getElementById(`dot-${i}`);
+                if (i <= stepNum) {
+                    dot.classList.remove('bg-white/25');
+                    dot.classList.add('bg-crimson', 'scale-110');
+                } else {
+                    dot.classList.add('bg-white/25');
+                    dot.classList.remove('bg-crimson', 'scale-110');
+                }
+            }
+
+            const sel = document.getElementById('creator-step-select');
+            if (sel) sel.value = String(stepNum);
+
+            if (stepNum === 2) {
+                stopAnnivSong();
+                playBdaySong();
+            } else if (stepNum === 4) {
+                stopBdaySong();
+                playAnnivSong();
+            } else if (stepNum === 5) {
+                burstPopEmojis(['🧸', '💖', '💋', '💕', '🥰']);
+            }
+        }
+
+        function checkBirthdayCode() {
+            const val = document.getElementById('bday-code-input').value.trim();
+            const box = document.getElementById('bday-lock-box');
+            const err = document.getElementById('bday-code-err');
+
+            if (val === '2122026') {
+                err.classList.add('hidden');
+                fireConfetti();
+                burstPopEmojis(['❤️', '💖', '🎂', '🐼', '🧸']);
+                setTimeout(() => goToStep(2), 350);
+            } else {
+                err.classList.remove('hidden');
+                box.classList.remove('shake');
+                void box.offsetWidth;
+                box.classList.add('shake');
+            }
+        }
+
+        document.getElementById('bday-code-input').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') checkBirthdayCode();
+        });
+
+        function checkAnnivCode() {
+            const val = document.getElementById('anniv-code-input').value.trim();
+            const box = document.getElementById('anniv-lock-box');
+            const err = document.getElementById('anniv-code-err');
+
+            if (val.toLowerCase() === '2024to2026') {
+                err.classList.add('hidden');
+                fireConfetti();
+                burstPopEmojis(['💋', '❤️', '💑', '🌹', '✨']);
+                setTimeout(() => goToStep(4), 350);
+            } else {
+                err.classList.remove('hidden');
+                box.classList.remove('shake');
+                void box.offsetWidth;
+                box.classList.add('shake');
+            }
+        }
+
+        document.getElementById('anniv-code-input').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') checkAnnivCode();
+        });
+
+        /* =====================================================================
+           4. SEPARATE BIRTHDAY & ANNIVERSARY AUDIO PLAYERS
+           ===================================================================== */
+        function playBdaySong() {
+            const audio = document.getElementById('bday-audio');
+            const status = document.getElementById('bday-song-status');
+            const disc = document.getElementById('bday-disc-icon');
+            if (state.bdaySongUrl) {
+                audio.play().then(() => {
+                    status.textContent = 'Now Playing ♪';
+                    disc.classList.add('animate-spin-disc');
+                }).catch(() => {
+                    status.textContent = 'Tap Play / Pause to start song';
+                    disc.classList.remove('animate-spin-disc');
+                });
+            } else {
+                status.textContent = 'Upload Birthday MP3 in Creator Mode 🎵';
+                disc.classList.remove('animate-spin-disc');
+            }
+        }
+
+        function stopBdaySong() {
+            document.getElementById('bday-audio').pause();
+        }
+
+        function toggleBdaySong() {
+            const audio = document.getElementById('bday-audio');
+            const status = document.getElementById('bday-song-status');
+            const disc = document.getElementById('bday-disc-icon');
+            if (!state.bdaySongUrl) {
+                showToast('Unlock Creator Mode (🔒) to upload your Birthday song!');
+                return;
+            }
+            if (audio.paused) {
+                audio.play();
+                status.textContent = 'Now Playing ♪';
+                disc.classList.add('animate-spin-disc');
+            } else {
+                audio.pause();
+                status.textContent = 'Paused';
+                disc.classList.remove('animate-spin-disc');
+            }
+        }
+
+        function playAnnivSong() {
+            const audio = document.getElementById('anniv-audio');
+            const status = document.getElementById('anniv-song-status');
+            const disc = document.getElementById('anniv-disc-icon');
+            if (state.annivSongUrl) {
+                audio.play().then(() => {
+                    status.textContent = 'Now Playing ♪';
+                    disc.classList.add('animate-spin-disc');
+                }).catch(() => {
+                    status.textContent = 'Tap Play / Pause to start song';
+                    disc.classList.remove('animate-spin-disc');
+                });
+            } else {
+                status.textContent = 'Upload Anniversary MP3 in Creator Mode 💋';
+                disc.classList.remove('animate-spin-disc');
+            }
+        }
+
+        function stopAnnivSong() {
+            document.getElementById('anniv-audio').pause();
+        }
+
+        function toggleAnnivSong() {
+            const audio = document.getElementById('anniv-audio');
+            const status = document.getElementById('anniv-song-status');
+            const disc = document.getElementById('anniv-disc-icon');
+            if (!state.annivSongUrl) {
+                showToast('Unlock Creator Mode (🔒) to upload your Anniversary song!');
+                return;
+            }
+            if (audio.paused) {
+                audio.play();
+                status.textContent = 'Now Playing ♪';
+                disc.classList.add('animate-spin-disc');
+            } else {
+                audio.pause();
+                status.textContent = 'Paused';
+                disc.classList.remove('animate-spin-disc');
+            }
+        }
+
+        function toggleMute(type) {
+            const audio = document.getElementById(type === 'bday' ? 'bday-audio' : 'anniv-audio');
+            const btn = document.getElementById(type === 'bday' ? 'bday-mute-btn' : 'anniv-mute-btn');
+            audio.muted = !audio.muted;
+            btn.innerHTML = audio.muted
+                ? '<i class="fa-solid fa-volume-xmark text-rose-400"></i>'
+                : '<i class="fa-solid fa-volume-high"></i>';
+        }
+
+        function uploadSong(type, event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = async (e) => {
+                const cleanName = file.name.replace(/\.[^/.]+$/, '');
+                if (type === 'bday') {
+                    state.bdaySongUrl = e.target.result;
+                    state.bdaySongName = cleanName;
+                    await persistState();
+                    renderUI();
+                    playBdaySong();
+                    showToast('✅ Saved Permanently! Birthday song ready 🎂🎵');
+                } else {
+                    state.annivSongUrl = e.target.result;
+                    state.annivSongName = cleanName;
+                    await persistState();
+                    renderUI();
+                    playAnnivSong();
+                    showToast('✅ Saved Permanently! Anniversary song ready 💋🎵');
+                }
+            };
+            reader.readAsDataURL(file);
+        }
+
+        /* =====================================================================
+           5. CREATOR-ONLY EDIT MODE & LOCKED SHAREABLE HTML EXPORT
+           ===================================================================== */
+        function openCreatorModal() {
+            if (IS_EXPORTED_LOCKED_FILE) return;
+            document.getElementById('creator-pin-field').value = '';
+            document.getElementById('creator-modal').classList.remove('hidden');
+            document.getElementById('creator-modal').classList.add('flex');
+        }
+
+        function closeCreatorModal() {
+            document.getElementById('creator-modal').classList.add('hidden');
+            document.getElementById('creator-modal').classList.remove('flex');
+        }
+
+        function verifyCreatorAccess() {
+            const pin = document.getElementById('creator-pin-field').value.trim();
+            if (pin === CREATOR_PIN) {
+                isCreatorUnlocked = true;
+                closeCreatorModal();
+                applyCreatorLockVisibility();
+                showToast('Creator Mode Unlocked! Everything auto-saves permanently ✨');
+            } else {
+                showToast('Wrong Creator PIN ❌');
+            }
+        }
+
+        function applyCreatorLockVisibility() {
+            const lockBtn = document.getElementById('creator-lock-btn');
+            const dock = document.getElementById('creator-dock');
+            const editElements = document.querySelectorAll('.creator-only');
+
+            if (IS_EXPORTED_LOCKED_FILE) {
+                if (lockBtn) lockBtn.remove();
+                if (dock) dock.remove();
+                editElements.forEach(el => el.remove());
+                return;
+            }
+
+            if (isCreatorUnlocked) {
+                lockBtn.classList.add('hidden');
+                dock.classList.remove('hidden');
+                editElements.forEach(el => el.classList.remove('hidden'));
+            } else {
+                lockBtn.classList.remove('hidden');
+                dock.classList.add('hidden');
+                editElements.forEach(el => el.classList.add('hidden'));
+            }
+        }
+
+        async function lockCreatorView() {
+            isCreatorUnlocked = false;
+            await persistState();
+            renderUI();
+            showToast('✅ Saved Permanently & Locked! 🔒💖');
+        }
+
+        function exportLockedShareableHTML() {
+            const wasUnlocked = isCreatorUnlocked;
+            isCreatorUnlocked = false;
+            applyCreatorLockVisibility();
+
+            const clonedDoc = document.documentElement.cloneNode(true);
+            clonedDoc.querySelectorAll('.creator-only, #creator-lock-btn, #creator-dock, #creator-modal').forEach(el => el.remove());
+
+            const stateScript = clonedDoc.querySelector('#embedded-keepsake-state');
+            if (stateScript) {
+                stateScript.textContent = JSON.stringify(state);
+            }
+
+            let finalHTML = '<!DOCTYPE html>\n' + clonedDoc.outerHTML;
+            finalHTML = finalHTML.replace('const IS_EXPORTED_LOCKED_FILE = false;', 'const IS_EXPORTED_LOCKED_FILE = true;');
+
+            const blob = new Blob([finalHTML], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'For_My_Thangoo_Surprise.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+
+            isCreatorUnlocked = wasUnlocked;
+            applyCreatorLockVisibility();
+            showToast('Exported Locked Shareable File! Recipients can only view & never edit 🔒✨');
+        }
+
+        /* =====================================================================
+           6. CONTENT EDITORS (PERMANENT AUTO-SAVE)
+           ===================================================================== */
+        function handleBdayPhotoUpload(idx, event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = async (e) => {
+                state.bdayPhotos[idx] = e.target.result;
+                await persistState();
+                renderUI();
+                showToast(`✅ Saved Permanently! Photo ${idx + 1} added 📸`);
+            };
+            reader.readAsDataURL(file);
+        }
+
+        async function updateBdayCaption(idx, val) {
+            state.bdayCaptions[idx] = val;
+            await persistState();
+            document.getElementById(`bday-cap-${idx}`).textContent = val;
+            showToast('✅ Saved Permanently!');
+        }
+
+        async function saveBdayLetter() {
+            state.bdayLetter.salutation = document.getElementById('edit-bday-salutation').value;
+            state.bdayLetter.body = document.getElementById('edit-bday-letter').value;
+            state.bdayLetter.signoff = document.getElementById('edit-bday-signoff').value;
+            await persistState();
+            renderUI();
+            fireConfetti();
+            showToast('✅ Saved Permanently! Birthday Letter updated 💌');
+        }
+
+        async function saveAnnivLetter() {
+            state.annivLetter = document.getElementById('edit-anniv-letter').value;
+            await persistState();
+            renderUI();
+            showToast('✅ Saved Permanently! Anniversary Letter updated 💋');
+        }
+
+        async function updateRouteNote(num, val) {
+            state.routeNotes[num - 1] = val;
+            await persistState();
+            renderUI();
+            showToast('✅ Saved Permanently!');
+        }
+
+        async function updateYearDesc(year, val) {
+            state.yearDescriptions[year] = val;
+            await persistState();
+            document.getElementById(`year-desc-${year}`).textContent = val;
+            showToast('✅ Saved Permanently!');
+        }
+
+        function addYearMedia(year, event) {
+            const files = Array.from(event.target.files);
+            if (!files.length) return;
+            files.forEach(file => {
+                const isVideo = file.type.startsWith('video/');
+                const reader = new FileReader();
+                reader.onload = async (e) => {
+                    state.memories[year].push({
+                        type: isVideo ? 'video' : 'image',
+                        src: e.target.result,
+                        caption: `${year} Memory 💖`
+                    });
+                    await persistState();
+                    renderTimelineYear(year);
+                    showToast(`✅ Saved Permanently to ${year} Memory Lane! ✨`);
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        async function editTimelineCaption(year, idx, val) {
+            state.memories[year][idx].caption = val;
+            await persistState();
+            renderTimelineYear(year);
+            showToast('✅ Saved Permanently!');
+        }
+
+        async function removeTimelineItem(year, idx) {
+            state.memories[year].splice(idx, 1);
+            await persistState();
+            renderTimelineYear(year);
+            showToast('Removed memory item');
+        }
+
+        async function saveFinaleMsg() {
+            state.finaleMsg = document.getElementById('edit-finale-msg').value;
+            await persistState();
+            renderUI();
+            showToast('✅ Saved Permanently! Finale message updated 🧸');
+        }
+
+        /* =====================================================================
+           7. FLOATING HEARTS, EMOJI BURSTS, CONFETTI & LIGHTBOX
+           ===================================================================== */
+        setInterval(() => {
+            const el = document.createElement('div');
+            el.className = 'floating-heart';
+            const icons = ['❤️', '💖', '💕', '💋', '✨'];
+            el.textContent = icons[Math.floor(Math.random() * icons.length)];
+            el.style.left = Math.random() * 94 + 'vw';
+            el.style.fontSize = (14 + Math.random() * 16) + 'px';
+            const dur = 6 + Math.random() * 4;
+            el.style.animationDuration = dur + 's';
+            document.body.appendChild(el);
+            setTimeout(() => el.remove(), dur * 1000);
+        }, 950);
+
+        setInterval(() => {
+            if (currentStep === 2) {
+                const pop = document.createElement('div');
+                pop.className = 'pop-emoji';
+                const set = ['❤️', '💖', '🎂', '🐼', '✨', '🥰'];
+                pop.textContent = set[Math.floor(Math.random() * set.length)];
+                pop.style.left = (15 + Math.random() * 70) + 'vw';
+                pop.style.top = (25 + Math.random() * 55) + 'vh';
+                document.body.appendChild(pop);
+                setTimeout(() => pop.remove(), 1500);
+            }
+        }, 2200);
+
+        function burstPopEmojis(set) {
+            for (let i = 0; i < 12; i++) {
+                setTimeout(() => {
+                    const pop = document.createElement('div');
+                    pop.className = 'pop-emoji';
+                    pop.textContent = set[Math.floor(Math.random() * set.length)];
+                    pop.style.left = (15 + Math.random() * 70) + 'vw';
+                    pop.style.top = (25 + Math.random() * 55) + 'vh';
+                    document.body.appendChild(pop);
+                    setTimeout(() => pop.remove(), 1500);
+                }, i * 80);
+            }
+        }
+
+        function fireConfetti() {
+            if (typeof confetti === 'function') {
+                confetti({
+                    particleCount: 95,
+                    spread: 75,
+                    origin: { y: 0.6 },
+                    colors: ['#ff2a6d', '#ffd166', '#ff758f', '#ffffff']
+                });
+            }
+        }
+
+        function openLightbox(src, caption) {
+            const lb = document.getElementById('lightbox');
+            const body = document.getElementById('lightbox-body');
+            body.innerHTML = `<img src="${src}" class="max-h-[75vh] rounded-2xl shadow-2xl border border-white/25 object-contain">
+                              <p class="font-script text-2xl text-white mt-3">${caption}</p>`;
+            lb.classList.remove('hidden');
+            lb.classList.add('flex');
+        }
+
+        function closeLightbox(e, force) {
+            if (force || e.target.id === 'lightbox') {
+                const lb = document.getElementById('lightbox');
+                lb.classList.add('hidden');
+                lb.classList.remove('flex');
+                document.getElementById('lightbox-body').innerHTML = '';
+            }
+        }
+
+        let toastTimeout;
+        function showToast(msg) {
+            const t = document.getElementById('toast-msg');
+            t.textContent = msg;
+            t.classList.remove('hidden');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => t.classList.add('hidden'), 3200);
+        }
+
+        window.addEventListener('DOMContentLoaded', async () => {
+            await restoreState();
+            renderUI();
+            document.body.style.overflow = 'hidden';
+        });
+    </script>
+
+
+<div class="floating-heart" style="left: 1.43443vw; font-size: 20.2734px; animation-duration: 8.16831s;">💋</div><div class="floating-heart" style="left: 76.4733vw; font-size: 18.205px; animation-duration: 8.7099s;">💖</div><div class="floating-heart" style="left: 16.6763vw; font-size: 20.1162px; animation-duration: 8.34903s;">💖</div><div class="floating-heart" style="left: 18.1224vw; font-size: 24.6715px; animation-duration: 8.1991s;">✨</div><div class="floating-heart" style="left: 52.0462vw; font-size: 25.7223px; animation-duration: 8.28609s;">💕</div><div class="floating-heart" style="left: 74.8949vw; font-size: 25.8584px; animation-duration: 8.71928s;">💖</div><div class="floating-heart" style="left: 21.6017vw; font-size: 19.0547px; animation-duration: 6.98751s;">💕</div><div class="floating-heart" style="left: 92.9867vw; font-size: 20.5892px; animation-duration: 8.24776s;">❤️</div></body></html>
